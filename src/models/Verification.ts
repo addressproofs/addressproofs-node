@@ -80,7 +80,7 @@ export interface Verification {
      */
     expectedAddress?: string | null;
     /**
-     * The signing link to send to the customer, while pending. Single-use.
+     * The signing link to send to the customer, while pending. Single-use. It points to the shared signing page (verify.addressproofs.com) or to the organization's own signing domain.
      */
     url?: string | null;
     /**

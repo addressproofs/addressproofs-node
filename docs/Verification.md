@@ -48,7 +48,7 @@ const example = {
   "customerRef": null,
   "chain": null,
   "expectedAddress": null,
-  "url": null,
+  "url": https://verify.addressproofs.com/#v=ver_3kQ9dX2mPq7a&k=9f8c1e0b6d4a2c7e5f3b1a9d8c6e4f2a,
   "redirectUrl": null,
   "metadata": null,
   "createdAt": null,

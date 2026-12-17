@@ -1,6 +1,6 @@
 {
   "name": "@addressproofs/sdk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "OpenAPI client for @addressproofs/sdk",
   "author": "OpenAPI-Generator",
   "repository": {
