@@ -28,3 +28,5 @@ src/index.ts
 test/**
 LICENSE
 NOTICE
+# Hand-maintained npm metadata (the generator writes placeholders).
+package.json

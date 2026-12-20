@@ -1,17 +1,39 @@
 {
   "name": "@addressproofs/sdk",
-  "version": "1.0.1",
-  "description": "OpenAPI client for @addressproofs/sdk",
-  "author": "OpenAPI-Generator",
+  "version": "1.0.2",
+  "description": "TypeScript/JavaScript client for the AddressProofs API: self-hosted address ownership proofs for VASPs and CASPs, with a webhook signature helper.",
+  "author": "AddressProofs <contact@addressproofs.com>",
+  "license": "Apache-2.0",
+  "homepage": "https://addressproofs.com/docs/sdks",
   "repository": {
     "type": "git",
-    "url": "https://github.com/GIT_USER_ID/GIT_REPO_ID.git"
+    "url": "git+https://github.com/addressproofs/addressproofs-node.git"
   },
-  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/addressproofs/addressproofs-node/issues"
+  },
+  "keywords": [
+    "addressproofs",
+    "travel rule",
+    "address ownership",
+    "self-hosted wallet",
+    "vasp",
+    "casp",
+    "api client"
+  ],
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "module": "./dist/esm/index.js",
   "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "build": "tsc && tsc -p tsconfig.esm.json",
     "prepare": "npm run build"
