@@ -47,6 +47,7 @@ export const ErrorErrorTypeEnum = {
     RateLimited: 'rate_limited',
     CreditsExhausted: 'credits_exhausted',
     AccountSuspended: 'account_suspended',
+    InsufficientScope: 'insufficient_scope',
     InternalError: 'internal_error',
 } as const;
 export type ErrorErrorTypeEnum = typeof ErrorErrorTypeEnum[keyof typeof ErrorErrorTypeEnum];

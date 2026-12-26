@@ -83,7 +83,7 @@ example().catch(console.error);
 |-------------|-------------|------------------|
 | **200** | OK |  -  |
 | **401** | Missing, malformed or revoked API key. |  -  |
-| **403** | The organization is suspended (account_suspended). |  -  |
+| **403** | The organization is suspended (account_suspended), or the API key\&#39;s access level is too low for this call (insufficient_scope): read keys can only GET, and customer erase, close, reopen and restore need an admin key. |  -  |
 | **404** | No such verification for this organization. |  -  |
 | **409** | The verification isn\&#39;t pending (conflict). |  -  |
 | **429** | Too many requests (rate_limited). Retry after a minute. |  -  |
@@ -166,7 +166,7 @@ example().catch(console.error);
 | **200** | OK |  -  |
 | **400** | Invalid request: a parameter is missing or wrong (see error.param). |  -  |
 | **401** | Missing, malformed or revoked API key. |  -  |
-| **403** | The organization is suspended (account_suspended). |  -  |
+| **403** | The organization is suspended (account_suspended), or the API key\&#39;s access level is too low for this call (insufficient_scope): read keys can only GET, and customer erase, close, reopen and restore need an admin key. |  -  |
 | **404** | No such verification for this organization. |  -  |
 | **429** | Too many requests (rate_limited). Retry after a minute. |  -  |
 
@@ -243,7 +243,7 @@ example().catch(console.error);
 | **400** | Invalid request: a parameter is missing or wrong (see error.param). |  -  |
 | **401** | Missing, malformed or revoked API key. |  -  |
 | **402** | Free verifications are used up (credits_exhausted). |  -  |
-| **403** | The organization is suspended (account_suspended). |  -  |
+| **403** | The organization is suspended (account_suspended), or the API key\&#39;s access level is too low for this call (insufficient_scope): read keys can only GET, and customer erase, close, reopen and restore need an admin key. |  -  |
 | **429** | Too many requests (rate_limited). Retry after a minute. |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#api-endpoints) [[Back to Model list]](../README.md#models) [[Back to README]](../README.md)
@@ -315,7 +315,7 @@ example().catch(console.error);
 |-------------|-------------|------------------|
 | **200** | OK |  -  |
 | **401** | Missing, malformed or revoked API key. |  -  |
-| **403** | The organization is suspended (account_suspended). |  -  |
+| **403** | The organization is suspended (account_suspended), or the API key\&#39;s access level is too low for this call (insufficient_scope): read keys can only GET, and customer erase, close, reopen and restore need an admin key. |  -  |
 | **404** | No such verification for this organization. |  -  |
 | **429** | Too many requests (rate_limited). Retry after a minute. |  -  |
 
@@ -390,7 +390,7 @@ example().catch(console.error);
 |-------------|-------------|------------------|
 | **200** | OK |  -  |
 | **401** | Missing, malformed or revoked API key. |  -  |
-| **403** | The organization is suspended (account_suspended). |  -  |
+| **403** | The organization is suspended (account_suspended), or the API key\&#39;s access level is too low for this call (insufficient_scope): read keys can only GET, and customer erase, close, reopen and restore need an admin key. |  -  |
 | **404** | No such verification for this organization. |  -  |
 | **429** | Too many requests (rate_limited). Retry after a minute. |  -  |
 
@@ -465,7 +465,7 @@ example().catch(console.error);
 |-------------|-------------|------------------|
 | **200** | The image. |  * X-Content-SHA256 - Hex SHA-256 of the image. <br>  |
 | **401** | Missing, malformed or revoked API key. |  -  |
-| **403** | The organization is suspended (account_suspended). |  -  |
+| **403** | The organization is suspended (account_suspended), or the API key\&#39;s access level is too low for this call (insufficient_scope): read keys can only GET, and customer erase, close, reopen and restore need an admin key. |  -  |
 | **404** | No such verification for this organization. |  -  |
 | **429** | Too many requests (rate_limited). Retry after a minute. |  -  |
 
@@ -550,7 +550,7 @@ example().catch(console.error);
 | **200** | OK |  -  |
 | **400** | Invalid request: a parameter is missing or wrong (see error.param). |  -  |
 | **401** | Missing, malformed or revoked API key. |  -  |
-| **403** | The organization is suspended (account_suspended). |  -  |
+| **403** | The organization is suspended (account_suspended), or the API key\&#39;s access level is too low for this call (insufficient_scope): read keys can only GET, and customer erase, close, reopen and restore need an admin key. |  -  |
 | **429** | Too many requests (rate_limited). Retry after a minute. |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#api-endpoints) [[Back to Model list]](../README.md#models) [[Back to README]](../README.md)
@@ -628,7 +628,7 @@ example().catch(console.error);
 | **200** | OK |  -  |
 | **400** | Invalid request: a parameter is missing or wrong (see error.param). |  -  |
 | **401** | Missing, malformed or revoked API key. |  -  |
-| **403** | The organization is suspended (account_suspended). |  -  |
+| **403** | The organization is suspended (account_suspended), or the API key\&#39;s access level is too low for this call (insufficient_scope): read keys can only GET, and customer erase, close, reopen and restore need an admin key. |  -  |
 | **404** | No such verification for this organization. |  -  |
 | **409** | The verification can\&#39;t be reviewed in its current status (conflict). |  -  |
 | **429** | Too many requests (rate_limited). Retry after a minute. |  -  |

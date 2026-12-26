@@ -30,7 +30,6 @@ docs/VerificationsApi.md
 docs/WebhookEvent.md
 docs/WebhookEventData.md
 docs/WebhookEventType.md
-package.json
 src/apis/CustomersApi.ts
 src/apis/VerificationsApi.ts
 src/apis/index.ts
