@@ -128,6 +128,10 @@ export interface Verification {
      */
     wallet?: string | null;
     /**
+     * What the proof shows: control means the customer can move funds, view_only means they can see payments to the address but not spend from it, and null means nothing is proven yet (or the verification failed, expired or was canceled).
+     */
+    proves?: VerificationProvesEnum | null;
+    /**
      * The exact statement the customer signed.
      */
     statement?: string | null;
@@ -178,6 +182,15 @@ export const VerificationObjectEnum = {
 } as const;
 export type VerificationObjectEnum = typeof VerificationObjectEnum[keyof typeof VerificationObjectEnum];
 
+/**
+ * @export
+ */
+export const VerificationProvesEnum = {
+    Control: 'control',
+    ViewOnly: 'view_only',
+} as const;
+export type VerificationProvesEnum = typeof VerificationProvesEnum[keyof typeof VerificationProvesEnum];
+
 
 /**
  * Check if a given object implements the Verification interface.
@@ -222,6 +235,7 @@ export function VerificationFromJSONTyped(json: any, ignoreDiscriminator: boolea
         'signatureFormat': json['signature_format'] === undefined ? undefined : json['signature_format'] === null ? null : json['signature_format'],
         'method': json['method'] === undefined ? undefined : json['method'] === null ? null : json['method'],
         'wallet': json['wallet'] === undefined ? undefined : json['wallet'] === null ? null : json['wallet'],
+        'proves': json['proves'] === undefined ? undefined : json['proves'] === null ? null : json['proves'],
         'statement': json['statement'] === undefined ? undefined : json['statement'] === null ? null : json['statement'],
         'checks': json['checks'] == null ? undefined : json['checks'],
         'onChainChecks': json['on_chain_checks'] == null ? undefined : json['on_chain_checks'],
@@ -264,6 +278,7 @@ export function VerificationToJSONTyped(value?: Verification | null, ignoreDiscr
         'signature_format': value['signatureFormat'],
         'method': value['method'],
         'wallet': value['wallet'],
+        'proves': value['proves'],
         'statement': value['statement'],
         'checks': value['checks'],
         'on_chain_checks': value['onChainChecks'],

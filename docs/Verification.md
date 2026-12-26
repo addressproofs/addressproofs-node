@@ -24,6 +24,7 @@ Name | Type
 `signatureFormat` | string
 `method` | string
 `wallet` | string
+`proves` | string
 `statement` | string
 `checks` | Array&lt;string&gt;
 `onChainChecks` | Array&lt;string&gt;
@@ -60,6 +61,7 @@ const example = {
   "signatureFormat": null,
   "method": null,
   "wallet": null,
+  "proves": null,
   "statement": null,
   "checks": null,
   "onChainChecks": null,

@@ -1,6 +1,6 @@
 {
   "name": "@addressproofs/sdk",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "TypeScript/JavaScript client for the AddressProofs API: self-hosted address ownership proofs for VASPs and CASPs, with a webhook signature helper.",
   "author": "AddressProofs <contact@addressproofs.com>",
   "license": "Apache-2.0",
