@@ -211,7 +211,7 @@ To build the TypeScript source code, you need to have Node.js and npm installed.
 After cloning the repository, navigate to the project directory and run:
 
 ```bash
-npm install
+npm run security:check
 npm run build
 ```
 
